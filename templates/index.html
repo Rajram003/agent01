@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Offline Voice Assistant</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Offline Voice Assistant</h1>
+      <p>
+        Tap the microphone to ask a question. The system transcribes your speech,
+        retrieves the most relevant PDF chunk, and responds with speech.
+      </p>
+    </header>
+
+    <section class="controls">
+      <button id="recordButton" class="record">Start Recording</button>
+      <button id="stopButton" class="stop" disabled>Stop</button>
+    </section>
+
+    <section class="status">
+      <h2>Status</h2>
+      <p id="statusMessage">Idle.</p>
+    </section>
+
+    <section class="output">
+      <div>
+        <h2>Transcript</h2>
+        <p id="transcript">—</p>
+      </div>
+      <div>
+        <h2>Answer</h2>
+        <p id="answer">—</p>
+      </div>
+    </section>
+
+    <audio id="audioPlayer" controls></audio>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

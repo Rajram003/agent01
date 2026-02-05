@@ -1,0 +1,5 @@
+flask
+numpy
+pyttsx3
+openai-whisper
+sentence-transformers
