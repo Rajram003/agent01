@@ -1,0 +1,87 @@
+:root {
+  color-scheme: light;
+  font-family: "Inter", system-ui, sans-serif;
+  background: #f5f6fb;
+  color: #1d1f2b;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 48px 24px 64px;
+}
+
+header h1 {
+  margin-bottom: 12px;
+  font-size: 2.5rem;
+}
+
+header p {
+  max-width: 720px;
+  line-height: 1.6;
+  color: #4c4f66;
+}
+
+.controls {
+  display: flex;
+  gap: 16px;
+  margin: 32px 0;
+}
+
+button {
+  padding: 12px 24px;
+  border-radius: 999px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.record {
+  background: #4c6fff;
+  color: #fff;
+}
+
+.stop {
+  background: #ff5d5d;
+  color: #fff;
+}
+
+.status {
+  background: #fff;
+  border-radius: 16px;
+  padding: 16px 24px;
+  box-shadow: 0 12px 24px rgba(13, 17, 46, 0.08);
+}
+
+.output {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  margin: 32px 0;
+}
+
+.output div {
+  background: #fff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 12px 24px rgba(13, 17, 46, 0.08);
+}
+
+h2 {
+  margin-top: 0;
+}
+
+audio {
+  width: 100%;
+}
